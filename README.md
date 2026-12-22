@@ -15,6 +15,7 @@ JavaScript client for interacting with the Unify Intent API in the browser.
   - [Default](#default)
   - [Navattic](#navattic)
 - [Configuration](#configuration)
+- [License](#license)
 
 ## Installation
 
@@ -459,3 +460,13 @@ The following configuration options can be passed when initializing the client:
   - `navatticProductDemos`: By default, the intent client will fire track events for [Navattic](https://www.navattic.com/) product demos. This option can be used to customize which Navattic demo events will result in Unify track events being fired or disable this behavior entirely.
 - `sessionDurationMinutes` - Length in minutes that user sessions will persist when no activities are tracked. Activities include `page`, `identify,` and `track` activities.
   - **Default**: `30`
+
+## License
+
+Licensed under the [MIT License](LICENSE). See [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES) for the licenses of bundled dependencies.
+
+### Checking a release
+
+Run `pnpm build:client` and `pnpm build:browser` with the frozen lockfile. Both builds regenerate `THIRD_PARTY_NOTICES` from the installed packages that contribute code to the minified output. Review and commit any changes to that file. Use `pnpm generate` separately when intentionally updating the checked-in API types.
+
+Run `pnpm pack` to create the release archive. The `prepack` check rejects missing or stale bundles and notices. Before publishing, inspect the archive for `LICENSE`, `THIRD_PARTY_NOTICES` and the CJS, ESM and standalone browser bundles.
