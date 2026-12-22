@@ -1,7 +1,9 @@
 {
   "verbose": true,
   "resetMocks": false,
-  "preset": "ts-jest",
+  "transform": {
+    "^.+\\.tsx?$": ["ts-jest", { "tsconfig": { "verbatimModuleSyntax": false } }]
+  },
   "roots": ["src"],
   "moduleDirectories": ["node_modules", "src"],
   "moduleFileExtensions": ["ts", "js"],
