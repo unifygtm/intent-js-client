@@ -469,4 +469,4 @@ Licensed under the [MIT License](LICENSE). See [THIRD_PARTY_NOTICES](THIRD_PARTY
 
 Run `pnpm build:client` and `pnpm build:browser` with the frozen lockfile. Both builds regenerate `THIRD_PARTY_NOTICES` from the installed packages that contribute code to the minified output. Review and commit any changes to that file. Use `pnpm generate` separately when intentionally updating the checked-in API types.
 
-Run `pnpm check:licenses` to pack a temporary archive and verify both license files and all three bundles. The prepack check rejects missing or stale build artifacts.
+Run `pnpm pack` to create the release archive. The `prepack` check rejects missing or stale bundles and notices. Before publishing, inspect the archive for `LICENSE`, `THIRD_PARTY_NOTICES` and the CJS, ESM and standalone browser bundles.

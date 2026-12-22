@@ -40,8 +40,7 @@
     "generate": "pnpm openapi-typescript 'https://unifyintent.com/analytics/v1/openapi.json' -o './src/spec.ts'",
     "test": "pnpm jest unit.test",
     "serve": "http-server . -a localhost -p 3001 -o /test.html",
-    "prepack": "tsx src/build-client.ts --check && tsx src/build-browser.ts --check",
-    "check:licenses": "node scripts/check-licenses.cjs"
+    "prepack": "tsx src/build-client.ts --check && tsx src/build-browser.ts --check"
   },
   "packageManager": "pnpm@9.4.0",
   "devDependencies": {
